@@ -8,8 +8,7 @@
 . Interested in Backend development.
 
 . Problem solver on Leetcode.
-
-. Experienced in Spring Boot and Express frameworks.
+ 
  
 
 ---
@@ -47,15 +46,7 @@
 </p>
  
 
-<h2 align="center">CI/CD</h2>
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=githubactions"/>
-
-</p>
-
----
+ 
 
 <h2 align="center">Version Control</h2>
 
